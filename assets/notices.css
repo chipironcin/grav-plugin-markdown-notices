@@ -4,7 +4,8 @@
 }
 
 .notices p {
-
+    margin: 15px 0px;
+    color: var(--notice-color);
 }
 
 .notices.yellow {
